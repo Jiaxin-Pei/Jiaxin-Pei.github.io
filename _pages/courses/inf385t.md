@@ -279,7 +279,7 @@ We welcome partnerships with investors, accelerators, and industry sponsors who 
 - **[Matthew Hartman](https://www.linkedin.com/in/matthewforresthartman/)** — Founder & Managing Partner, [Factorial Capital](https://factorial.cc/)
 - **[Zach Meltzer](https://www.linkedin.com/in/zach-meltzer/)** — Founder & CEO, [VeryAI](https://very.org)
 - **[Dae Kim](https://www.linkedin.com/in/kimdae/)** — GTM, [TypeSafe AI](https://typesafe.ai/)
-- **[Aaron Barker](https://www.michaelbest.com/people/aaron-barker/)** — Managing Partner, Austin, and Head of Venture Best, Texas, [Michael Best](https://www.michaelbest.com/)
+- **[Aaron Barker](https://www.michaelbest.com/people/aaron-barker/)** — Managing Partner and Head of Venture Best, [Michael Best](https://www.michaelbest.com/)
 
 
 ## Syllabus {#syllabus}
@@ -649,7 +649,7 @@ By the end of this course, students will be able to:
 ### Week 15 (11/30–12/4) – Incorporation, fundraising, and legal matters {#week-15}
 
 * Incorporation, fundraising, and the legal work of starting a company. We also prepared for the public demo day.
-* Guest speaker: [Aaron Barker](https://www.michaelbest.com/people/aaron-barker/), Managing Partner of the Austin office and Head of Venture Best, Texas, at [Michael Best](https://www.michaelbest.com/), on startup legal matters.
+* Guest speaker: [Aaron Barker](https://www.michaelbest.com/people/aaron-barker/), Managing Partner and Head of Venture Best, [Michael Best](https://www.michaelbest.com/), on startup legal matters.
 * <details><summary>Homework</summary><ul>
     <li>Final iteration. Polish the demo day presentation.</li>
     </ul></details>
