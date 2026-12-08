@@ -188,9 +188,9 @@ The University of Texas at Austin, Fall 2026
           <li><a class="course-page-toc-link" href="#week-10">Week 10: Preparing for the internal demo day</a></li>
           <li><a class="course-page-toc-link" href="#week-11">Week 11: Internal Demo Day</a></li>
           <li><a class="course-page-toc-link" href="#week-12">Week 12: Demo day reflections, pitching, and go-to-market</a></li>
-          <li><a class="course-page-toc-link" href="#week-13">Week 13: AI economics, moats, and go-to-market</a></li>
+          <li><a class="course-page-toc-link" href="#week-13">Week 13: Team and company setup</a></li>
           <li><a class="course-page-toc-link" href="#week-14">Week 14: Thanksgiving break</a></li>
-          <li><a class="course-page-toc-link" href="#week-15">Week 15: Final guest lecture &amp; pitch practice</a></li>
+          <li><a class="course-page-toc-link" href="#week-15">Week 15: Incorporation, fundraising, and legal matters</a></li>
           <li><a class="course-page-toc-link" href="#week-16">Week 16: Public demo day</a></li>
         </ul>
       </li>
@@ -213,7 +213,7 @@ While this is listed as a graduate-level class, we welcome **both undergrad and 
 
 We hold ourselves and our students to the highest standard. This course is fast-paced and demanding—expect to invest serious time and energy every week. But if you are passionate about building with AI and ready to put in the work, you will leave with a product you are proud of, skills that transfer directly to industry, a portfolio piece that speaks for itself—and, ultimately, an opportunity that changes your life.
 
-The semester culminates in a public demo day with investors from top venture capital firms. Standout teams will have fast-track access to leading accelerator programs to continue building beyond the classroom.
+The semester culminates in a public demo day at [Antler](https://www.antler.co/) on December 8, with investors from top venture capital firms. Standout teams will have fast-track access to leading accelerator programs to continue building beyond the classroom.
 
 <div style="order: -1; padding: 14px 18px; margin: 1.5em 0;">
   <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 18px; padding-bottom: 14px; margin-bottom: 14px;">
@@ -274,16 +274,12 @@ We welcome partnerships with investors, accelerators, and industry sponsors who 
 
 - **[Xingyao Wang](https://xwang.dev/)** — Co-founder, [OpenHands](https://openhands.dev/)
 - **[Ujwal Chaudhari](https://www.linkedin.com/in/unujwal/)** — Lead Product Manager, AI Agents & Agentic Commerce, [Visa](https://www.visa.com/)
-- **Alex Shan** — Co-founder & CEO, [Judgement Labs](https://judgmentlabs.ai/)
-- **Yu Gu** — Co-founder, [NeoCognition](https://neocognition.io/)
-- **Sharon Lee** — Co-founder, [Moonlake AI](https://moonlakeai.com/)
-- **Nishkarsh Srivastava** Founder & CEO, [HydraDB](https://hydradb.com)
 - **[Kolento Hou](https://www.linkedin.com/in/kolentohou)** — Co-founder & CEO, [Emergences Labs](https://emergences.ai)
-- **[Cai Chen](https://www.linkedin.com/in/cai-chen-cc)** — Co-founder & COO, [Emergences Labs](https://emergences.ai)
 - **[Stan Chang](https://www.linkedin.com/in/stanchang/)** — Head of Product, [Gumshoe AI](https://gumshoe.ai/)
 - **[Matthew Hartman](https://www.linkedin.com/in/matthewforresthartman/)** — Founder & Managing Partner, [Factorial Capital](https://factorial.cc/)
 - **[Zach Meltzer](https://www.linkedin.com/in/zach-meltzer/)** — Founder & CEO, [VeryAI](https://very.org)
 - **[Dae Kim](https://www.linkedin.com/in/kimdae/)** — GTM, [TypeSafe AI](https://typesafe.ai/)
+- **[Aaron Barker](https://www.michaelbest.com/people/aaron-barker/)** — Managing Partner, Austin, and Head of Venture Best, Texas, [Michael Best](https://www.michaelbest.com/)
 
 
 ## Syllabus {#syllabus}
@@ -301,7 +297,7 @@ Students should be comfortable with using coding agents to build things. You don
 
 This course is organized around one central activity: building an AI product that real people can use. In the first part of the semester, students study the current AI application landscape, talk with potential users, and turn an idea into a prototype and pitch. After a lightweight demo day, students form teams around the strongest ideas and spend the rest of the course turning one prototype into a more serious product.
 
-Class time mixes guest lectures from venture capitalists and startup founders, in-class work on the product, and advising. As students develop their projects, we cover coding and personal agents, AI-native distribution, timing, demand, and product, then personalized group advising and preparation for the internal demo day. After the internal demo day, we reflect on what landed, then cover how to pitch and take a product to market, along with defensibility. Students will test their products with real-world users, and at the end of the semester, we will hold a public demo day where teams can pitch directly to investors.
+Class time mixes guest lectures from venture capitalists, startup founders, and startup lawyers, in-class work on the product, and advising. As students develop their projects, we cover coding and personal agents, AI-native distribution, timing, demand, and product, then personalized group advising and preparation for the internal demo day. After the internal demo day, we reflect on what landed, then cover how to pitch and take a product to market, team and company setup, and incorporation, fundraising, and legal matters. Students will test their products with real-world users, and at the end of the semester, we will hold a public demo day at [Antler](https://www.antler.co/) where teams can pitch directly to investors.
 
 By the end of this course, students will be able to:
 
@@ -440,13 +436,13 @@ By the end of this course, students will be able to:
     <div class="phase-icon">🔄</div>
     <div class="phase-title">Iterate &amp; Ship</div>
     <div class="phase-weeks">Weeks 12–15</div>
-    <div class="phase-desc">Demo reflections, pitching, moats, go-to-market</div>
+    <div class="phase-desc">Pitching, company setup, fundraising, and legal</div>
   </div>
   <div class="phase phase-launch">
     <div class="phase-icon">🚀</div>
     <div class="phase-title">Public Demo Day</div>
     <div class="phase-weeks">Week 16</div>
-    <div class="phase-desc">Pitch to investors</div>
+    <div class="phase-desc">Pitch to investors at Antler</div>
   </div>
 </div>
 
@@ -637,17 +633,12 @@ By the end of this course, students will be able to:
     <li>Iterate based on demo day and real user feedback. Revise the pitch for the public demo day.</li>
     </ul></details>
 
-### Week 13 (11/16–11/20) – AI economics, moats, and go-to-market {#week-13}
+### Week 13 (11/16–11/20) – Team and company setup {#week-13}
 
-* What makes an LLM application defensible when models keep getting better and cheaper? We will cover data flywheels, workflow lock-in, vertical vs. horizontal strategy, pricing, and how to pitch to investors. Students will also draft a YC application for their project.
+* How to set up a founding team and a company: roles, equity, and what has to be in place before incorporation and fundraising.
 * Guest speaker: [Zach Meltzer](https://www.linkedin.com/in/zach-meltzer/) ([VeryAI](https://very.org))
-* <details><summary>Readings</summary><ul>
-    <li><a href="https://sequoiacap.com/podcast/training-data-winston-weinberg/">Sequoia, Training Data: Harvey's Winston Weinberg</a></li>
-    <li><a href="https://www.lennysnewsletter.com/p/the-rise-of-cursor-michael-truell">Lenny's Newsletter, The Rise of Cursor — Michael Truell</a></li>
-    <li><a href="https://www.ycombinator.com/howtoapply">Y Combinator, How to Apply to YC</a></li>
-    </ul></details>
 * <details><summary>Homework</summary><ul>
-    <li>Iterate based on real user feedback. Draft a YC application for your project.</li>
+    <li>Iterate based on real user feedback. Work through team roles and company setup for your project.</li>
     </ul></details>
 * **Networking:** Evening networking event on Nov 16.
 
@@ -655,16 +646,17 @@ By the end of this course, students will be able to:
 
 * No classes.
 
-### Week 15 (11/30–12/4) – Final guest lecture & pitch practice {#week-15}
+### Week 15 (11/30–12/4) – Incorporation, fundraising, and legal matters {#week-15}
 
-* Final guest lecture from a researcher or founder on what is next, followed by in-class pitch practice and feedback.
+* Incorporation, fundraising, and the legal work of starting a company. We also prepared for the public demo day.
+* Guest speaker: [Aaron Barker](https://www.michaelbest.com/people/aaron-barker/), Managing Partner of the Austin office and Head of Venture Best, Texas, at [Michael Best](https://www.michaelbest.com/), on startup legal matters.
 * <details><summary>Homework</summary><ul>
-    <li>Final iteration. Polish demo day presentation</li>
+    <li>Final iteration. Polish the demo day presentation.</li>
     </ul></details>
 
-### Week 16 (12/7) – Public demo day {#week-16}
+### Week 16 (12/8) – Public demo day {#week-16}
 
-* Last class day.
+* Public demo day at [Antler](https://www.antler.co/) on December 8. Teams pitch to investors.
 
 ### Technical foundations (Canvas reference page)
 
