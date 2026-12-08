@@ -237,6 +237,9 @@ The semester culminates in a public demo day at [Antler](https://www.antler.co/)
   <a href="https://www.antler.co/" target="_blank" rel="noopener noreferrer" aria-label="Antler" style="display: flex; align-items: center; line-height: 0;">
     <img src="https://cdn.prod.website-files.com/68c1084e137e63873a526f0f/690047f65a959fb6a5420490_Antler-logo.png" alt="Antler" style="display: block; width: auto; height: 32px;">
   </a>
+  <a href="https://www.genesisut.com" target="_blank" rel="noopener noreferrer" aria-label="Genesis" style="display: flex; align-items: center; line-height: 0;">
+    <img src="https://images.squarespace-cdn.com/content/v1/5aaed3adcef3728570f197b4/1525105642031-G4K3SQWV8USAMVQ46VBX/HighResGenesisLogoBlackFullPoppins.png" alt="Genesis" style="display: block; width: auto; height: 40px;">
+  </a>
   <a href="https://standardvc.com/" target="_blank" rel="noopener noreferrer" aria-label="Standard" style="display: flex; align-items: center; background: #111; padding: 8px 12px; border-radius: 4px; line-height: 0;">
     <svg width="140" height="17" viewBox="0 0 221 27" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img">
       <title>Standard</title>
