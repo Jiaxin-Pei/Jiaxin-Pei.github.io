@@ -146,6 +146,7 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - _pages/courses/ai-startup/F26/raw_resources
 keep_files:
   - .git
   - .svn

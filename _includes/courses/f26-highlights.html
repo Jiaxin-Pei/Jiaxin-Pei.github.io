@@ -1,0 +1,363 @@
+{::nomarkdown}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;display=swap">
+<style>
+.course-highlights {
+  box-sizing: border-box;
+  max-width: 960px;
+  margin: 1.4rem auto 2rem;
+  padding: 0 8px;
+  background: #fff;
+  color: #1a1a1a;
+  font-family: Inter, system-ui, sans-serif;
+}
+.course-highlights *,
+.course-highlights *::before,
+.course-highlights *::after { box-sizing: border-box; }
+.page__content .course-highlights a {
+  color: inherit;
+  text-decoration: none;
+}
+.page__content .course-highlights a:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.page__content .course-highlights a:hover img {
+  box-shadow: none;
+}
+.course-highlights img {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.hl-stats {
+  display: grid;
+  grid-template-columns: 1.7fr repeat(6, 1fr);
+  margin-top: 16px;
+  padding: 14px 0 12px;
+  border-top: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+}
+.hl-stat {
+  padding: 0 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  min-width: 0;
+}
+.hl-stat-num {
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.hl-stat:first-child .hl-stat-num { color: #a34a00; }
+.hl-stat-label {
+  font-size: 9.5px;
+  line-height: 1.35;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #666;
+  min-height: 2.7em;
+}
+.hl-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  margin: 20px 0 12px;
+  flex-wrap: wrap;
+}
+.course-highlights h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  text-align: left;
+}
+.hl-note { font-size: 11px; color: #555; }
+.hl-startups {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 12px;
+  row-gap: 18px;
+}
+.startup-card {
+  display: flex;
+  flex: 0 0 calc((100% - 72px) / 7);
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
+  border-radius: 6px;
+}
+.startup-card:hover .startup-name,
+.startup-card:focus-visible .startup-name { color: #a34a00; }
+.startup-card:focus-visible {
+  outline: 2px solid #a34a00;
+  outline-offset: 3px;
+}
+.startup-logo {
+  height: 46px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.startup-logo img {
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+.startup-logo .logo-lg { height: 40px; }
+.startup-logo .logo-md { height: 30px; }
+.startup-logo .logo-sm { height: 22px; }
+.startup-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+.startup-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.startup-badges { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.startup-badges img { display: block; width: auto; object-fit: contain; }
+.badge-yc { height: 15px; width: 15px; }
+.badge-afore { height: 13px; }
+.badge-character { height: 15px; width: 15px; }
+.startup-desc {
+  font-size: 10.5px;
+  line-height: 1.35;
+  color: #555;
+  margin-top: 3px;
+  min-height: 4em;
+}
+.hl-partners {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.hl-partner-labels,
+.hl-partner-logos,
+.hl-units {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.hl-partner-labels { row-gap: 10px; }
+.hl-partner-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6b6b6b;
+  text-align: center;
+}
+.hl-partner-label.span-4 { grid-column: span 4; }
+.hl-partner-logos a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  min-width: 0;
+}
+.hl-partner-logos a:first-child { border-right: 1px solid #e6e6e6; }
+.hl-partner-logos img { height: 22px; width: auto; max-width: 88%; object-fit: contain; display: block; }
+.hl-partner-logos .genesis-logo { height: 26px; }
+.hl-partner-logos svg { display: block; }
+.hl-openai svg { height: 24px; width: auto; fill: #000; }
+.hl-hydradb {
+  font-family: Inter, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #ff571a;
+}
+.hl-standard {
+  background: #111;
+  padding: 9px 13px;
+  border-radius: 4px;
+  line-height: 0;
+}
+.hl-standard svg { height: 13px; width: auto; }
+.hl-units {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 2px;
+  padding-top: 12px;
+  border-top: 1px solid #e6e6e6;
+}
+.hl-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.1;
+  text-align: center;
+}
+.hl-unit span:first-child { font-size: 10px; color: #bf5700; }
+.hl-unit span:last-child { font-size: 15px; color: #333f48; }
+@media (max-width: 980px) {
+  .hl-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .startup-card { flex-basis: calc((100% - 36px) / 4); }
+}
+@media (max-width: 680px) {
+  .hl-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 16px; }
+  .hl-stat { padding: 4px 8px; }
+  .hl-stat-num { font-size: 26px; }
+  .hl-partner-logos a:first-child { border-right: 0; }
+  .startup-card { flex-basis: calc((100% - 12px) / 2); }
+  .hl-partner-labels { display: none; }
+  .hl-partner-logos,
+  .hl-units { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 16px; }
+  .hl-unit span:last-child { font-size: 14px; }
+}
+</style>
+<section class="course-highlights" id="the-startups" aria-label="Fall 2026 class highlights">
+  <div class="hl-stats">
+    <div class="hl-stat"><div class="hl-stat-num">$1.5M</div><div class="hl-stat-label">Venture funding raised before class end</div></div>
+    <div class="hl-stat"><div class="hl-stat-num">170</div><div class="hl-stat-label">Applicants</div></div>
+    <div class="hl-stat"><div class="hl-stat-num">43</div><div class="hl-stat-label">Builders in class</div></div>
+    <div class="hl-stat"><div class="hl-stat-num">19</div><div class="hl-stat-label">Startups</div></div>
+    <div class="hl-stat"><div class="hl-stat-num">103</div><div class="hl-stat-label">Ideas explored</div></div>
+    <div class="hl-stat"><div class="hl-stat-num">404</div><div class="hl-stat-label">Guest engagements</div></div>
+    <div class="hl-stat"><div class="hl-stat-num">4</div><div class="hl-stat-label">Community events</div></div>
+  </div>
+
+  <div class="hl-section-head">
+    <h2>The startups</h2>
+    <div class="hl-note">Already backed by Y Combinator, Afore Capital and Character Labs</div>
+  </div>
+  <div class="hl-startups">
+    <a class="startup-card" href="https://quokkaconnect.com/" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-lg" src="/images/ai-startup/f26/quokkaconnect.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">QuokkaConnect</span></span>
+      <span class="startup-desc">Connects people at nearby events through shared interests.</span>
+    </a>
+    <a class="startup-card" href="https://slugllm.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-md" src="/images/ai-startup/f26/slug.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Slug</span><span class="startup-badges"><img class="badge-yc" src="/images/ai-startup/f26/ycombinator.png" alt="Backed by Y Combinator"></span></span>
+      <span class="startup-desc">Makes LLM inference more affordable for background agents.</span>
+    </a>
+    <a class="startup-card" href="https://undersigned.us" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-lg" src="/images/ai-startup/f26/undersigned.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Undersigned</span></span>
+      <span class="startup-desc">Flags questionable aircraft maintenance charges for jet owners.</span>
+    </a>
+    <a class="startup-card" href="https://weekend-robotics.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-lg" src="/images/ai-startup/f26/weekend-robotics.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Weekend Robotics</span></span>
+      <span class="startup-desc">Builds compact humanoid robots for makers and education.</span>
+    </a>
+    <a class="startup-card" href="https://playground.schemarouter.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/schemaloop.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">SchemaLoop</span></span>
+      <span class="startup-desc">Uses AI agents to build predictive models from enterprise data.</span>
+    </a>
+    <a class="startup-card" href="https://www.use-asterism.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-lg" src="/images/ai-startup/f26/asterism.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Asterism</span></span>
+      <span class="startup-desc">Brings AI productivity assistance to the web and Mac.</span>
+    </a>
+    <a class="startup-card" href="https://coordigent.com/install" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/coordigent.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Coordigent</span><span class="startup-badges"><img class="badge-afore" src="/images/ai-startup/f26/afore.png" alt="Backed by Afore Capital"><img class="badge-character" src="/images/ai-startup/f26/character-labs.png" alt="Backed by Character Labs"></span></span>
+      <span class="startup-desc">Helps coding agents collaborate and avoid conflicting edits.</span>
+    </a>
+    <a class="startup-card" href="https://www.veratori.com/" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-lg" src="/images/ai-startup/f26/veratori.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Veratori</span></span>
+      <span class="startup-desc">Connects restaurants and diners through discounted surplus meals.</span>
+    </a>
+    <a class="startup-card" href="https://plantbuddi.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-md" src="/images/ai-startup/f26/buddi.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Buddi</span></span>
+      <span class="startup-desc">Combines AI plant care with a smart-watering system.</span>
+    </a>
+    <a class="startup-card" href="https://lemmaris.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-lg" src="/images/ai-startup/f26/lemmaris.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Lemmaris</span></span>
+      <span class="startup-desc">Teaches engineering through interactive lessons and adaptive support.</span>
+    </a>
+    <a class="startup-card" href="https://www.tryperiphery.io" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/periphery.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Periphery</span></span>
+      <span class="startup-desc">Turns codebase context into user journeys, tickets and tests.</span>
+    </a>
+    <a class="startup-card" href="https://viderilabs.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-md" src="/images/ai-startup/f26/videri.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Videri Labs</span></span>
+      <span class="startup-desc">Helps service businesses get discovered in AI recommendations.</span>
+    </a>
+    <a class="startup-card" href="https://bncr.ai" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-md" src="/images/ai-startup/f26/bncr.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">BNCR</span></span>
+      <span class="startup-desc">Checks AI-agent actions before they reach physical machines.</span>
+    </a>
+    <a class="startup-card" href="https://larch-engine.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-lg" src="/images/ai-startup/f26/larch.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Larch</span></span>
+      <span class="startup-desc">Runs AI models and agent workflows locally on your own hardware.</span>
+    </a>
+    <a class="startup-card" href="https://longhornlinks.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/longhorn-links.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Longhorn Links</span></span>
+      <span class="startup-desc">Helps students discover campus services and opportunities.</span>
+    </a>
+    <a class="startup-card" href="https://alphasignalos.io" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/alpha-signal.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Alpha Signal</span></span>
+      <span class="startup-desc">Gives PE-backed finance leaders one trusted revenue number.</span>
+    </a>
+    <a class="startup-card" href="https://getminmax.com" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/minmax.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">min/Max</span></span>
+      <span class="startup-desc">Recommends the best credit card for each purchase.</span>
+    </a>
+    <a class="startup-card" href="https://apovo.health" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/apovo.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">Apovo</span></span>
+      <span class="startup-desc">Helps cancer patients access grants, support and coordinated care.</span>
+    </a>
+    <a class="startup-card" href="https://www.protoflow.ai" target="_blank" rel="noopener noreferrer">
+      <span class="startup-logo"><img class="logo-sm" src="/images/ai-startup/f26/protoflow.png" alt=""></span>
+      <span class="startup-name-row"><span class="startup-name">ProtoFlow</span><span class="startup-badges"><img class="badge-yc" src="/images/ai-startup/f26/ycombinator.png" alt="Backed by Y Combinator"></span></span>
+      <span class="startup-desc">Turns circuit ideas into editable PCB designs and manufacturing files.</span>
+    </a>
+  </div>
+
+  <div class="hl-partners">
+    <div class="hl-partner-labels">
+      <div class="hl-partner-label">Premier partner</div>
+      <div class="hl-partner-label span-4">Partners</div>
+    </div>
+    <div class="hl-partner-logos">
+      <a class="hl-openai" href="https://openai.com/" target="_blank" rel="noopener noreferrer" aria-label="OpenAI"><svg viewBox="0 0 1180 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OpenAI" ><path d="M444.7,68.2c-47.3,0-86.1,38.7-86.1,86.1s38.7,86.1,86.1,86.1s86.1-38.5,86.1-86.1S492.2,68.2,444.7,68.2z M444.7,209.5c-29.4,0-53.1-24.1-53.1-55.2S415.3,99,444.7,99c29.4,0,53.1,24.1,53.1,55.2S474.1,209.5,444.7,209.5z"></path><path d="M617.7,116c-15.5,0-30.6,6.2-38.5,16.7v-14.3h-31.1v167.3h31.1v-60.5c7.9,9.8,22.5,15.1,38.5,15.1c33.5,0,59.8-26.3,59.8-62.2S651.2,116,617.7,116z M612.5,213.3c-17.7,0-33.5-13.9-33.5-35.1s15.8-35.1,33.5-35.1c17.7,0,33.5,13.9,33.5,35.1S630.2,213.3,612.5,213.3z"></path><path d="M750.6,116c-33.9,0-60.7,26.5-60.7,62.2s23.4,62.2,61.7,62.2c31.3,0,51.4-18.9,57.6-40.2h-30.4c-3.8,8.8-14.6,15.1-27.5,15.1c-16,0-28.2-11.2-31.1-27.3h90.4v-12.2C810.6,143.2,787.9,116,750.6,116z M720.5,165.9c3.3-15.1,15.8-24.9,30.8-24.9c16,0,28.2,10.5,29.6,24.9H720.5z"></path><path d="M893.3,116c-13.9,0-28.4,6.2-35.1,16.5v-14.1h-31.1v119.5h31.1v-64.3c0-18.6,10-30.8,26.3-30.8c15.1,0,23.2,11.5,23.2,27.5v67.6h31.1v-72.7C938.8,135.6,920.6,116,893.3,116z"></path><path d="M1018.3,70.6l-67.6,167.3h33.2l14.3-36.6h77l14.3,36.6h33.7l-67.2-167.3H1018.3z M1009,173.6l27.7-70l27.5,70H1009z"></path><path d="M1167.5,70.6H1136v167.3h31.6V70.6z"></path><path d="M123.2,118.3V85c0-2.2,0.6-3.8,2.9-5.1L187.9,44c8.3-4.8,18.9-7,29.2-7c39.1,0,63.8,30.1,63.8,62.5c0,2.6,0,6.1-0.6,9l-64.7-37.8c-3.2-1.9-6.7-2.2-10.6,0L123.2,118.3z M266.1,236.6v-74c0-4.2-1.6-7-5.4-9.3l-82-47.7l28.8-16.7c1.6-1,4.2-1,5.8,0l62.2,35.9c17.6,10.3,29.8,32.7,29.8,54.1C305.2,204.2,289.8,227.6,266.1,236.6z M106.2,172.8l-28.5-17c-2.2-1.3-2.9-2.9-2.9-5.1V79.3c0-34.9,26.6-61.2,62.8-61.2c14.1,0,27.6,4.8,38.4,13.5L111.7,69c-3.8,2.2-5.4,5.1-5.4,9.3V172.8z M162,204.9l-38.8-21.8v-46.1l38.8-21.8l38.4,21.8v46.1L162,204.9z M186,301.9c-14.1,0-27.6-4.8-38.4-13.5L212,251c3.8-2.2,5.4-5.1,5.4-9.3v-94.5l28.8,17c2.2,1.3,2.9,2.9,2.9,5.1v71.5C249.1,275.7,222.2,301.9,186,301.9z M110.4,231.1l-62.2-35.9c-17.6-10.3-29.8-32.7-29.8-54.1c0-25.6,15.7-48.7,39.4-57.7v74.3c0,4.2,1.6,7,5.4,9.3l81.7,47.4l-28.8,16.7C114.6,232.1,112,232.1,110.4,231.1z M106.5,283c-36.8,0-63.8-27.6-63.8-61.8c0-3.2,0.3-6.4,0.6-9.3l64.4,37.2c3.8,2.2,7,2.2,10.9,0l81.7-47.4V235c0,2.2-0.6,3.8-2.9,5.1L135.7,276C127.4,280.8,116.8,283,106.5,283z M186,319.2c38.4,0,70.5-27.6,77.5-64.1c35.9-9,59-42.3,59-76.3c0-22.4-9.6-43.9-27.2-59.6c1.6-6.7,2.9-13.8,2.9-20.5c0-45.2-36.8-79.1-79.1-79.1c-8.7,0-17.3,1.6-25.6,4.5C179,9.7,159.4,0.8,137.6,0.8c-38.4,0-70.5,27.6-77.5,64.1c-35.9,9-59,42.3-59,76.3c0,22.4,9.6,43.9,27.2,59.6c-1.6,6.7-2.9,13.8-2.9,20.5c0,45.2,36.8,79.1,79.1,79.1c8.7,0,17.3-1.6,25.6-4.5C144.7,310.3,164.2,319.2,186,319.2z"></path></svg></a>
+      <a href="https://hydradb.com" target="_blank" rel="noopener noreferrer" aria-label="HydraDB"><span class="hl-hydradb">HydraDB</span></a>
+      <a href="https://www.antler.co/" target="_blank" rel="noopener noreferrer" aria-label="Antler"><img src="/images/ai-startup/f26/antler.png" alt=""></a>
+      <a href="https://www.genesisut.com" target="_blank" rel="noopener noreferrer" aria-label="Genesis"><img class="genesis-logo" src="/images/ai-startup/f26/genesis.png" alt=""></a>
+      <a href="https://standardvc.com/" target="_blank" rel="noopener noreferrer" aria-label="Standard"><span class="hl-standard"><svg viewBox="0 0 221 27" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Standard" ><path fill-rule="evenodd" clip-rule="evenodd" fill="#85B1B4" d="M33.0239 8.21893H37.6309V26.4113H33.0239V8.21893Z M25.0919 4.63063H45.8789V0.403931H24.7759V4.63943H25.0919V4.63063Z M192.276 26.4113L185.254 16.5656C188.895 15.5625 191.458 12.9618 191.458 8.65203C191.458 3.56193 187.78 0.403931 181.799 0.403931H170.207V26.4113H174.777V17.3459H174.778V13.2961H174.777V4.56513H181.427C184.808 4.56513 186.814 6.05123 186.814 8.91203C186.814 11.5871 184.734 13.2961 181.464 13.2961H178.366V17.3459H180.498L186.889 26.4113H192.276Z M5.61017 7.17062C5.61017 5.4244 7.17062 4.04973 9.84568 4.04973C12.2235 4.04973 14.5642 4.97856 16.9048 6.72477L19.357 3.2695C16.7191 1.15176 13.7096 0 9.91998 0C4.75564 0 1.0403 3.04658 1.0403 7.5793C1.0403 12.4092 4.16119 14.044 9.69705 15.3815C14.527 16.4961 15.5673 17.4992 15.5673 19.3941C15.5673 21.4004 13.784 22.7007 10.9603 22.7007C7.72792 22.7007 5.23864 21.4747 2.74936 19.3198L0 22.5893C3.12089 25.3758 6.87339 26.7505 10.8488 26.7505C16.3104 26.7505 20.1372 23.8525 20.1372 18.9482C20.1372 14.6013 17.2764 12.6321 11.7777 11.2946C6.79908 10.1057 5.61017 9.21406 5.61017 7.17062ZM59.9317 0.185767H64.1672L75.6105 26.3789H70.7805L68.1426 20.1H55.8449L53.1698 26.3789H48.4885L59.9317 0.185767ZM57.5168 16.0503H66.4707L61.9752 5.64732L57.5168 16.0503ZM98.7957 18.3538L84.8631 0.371535H80.6277V26.3789H85.1232V7.87653L99.4644 26.3789H103.291V0.371535H98.7957V18.3538ZM120.235 0.371535C128.409 0.371535 134.056 5.9817 134.056 13.3381C134.056 20.6944 128.409 26.3789 120.235 26.3789H110.538V0.371535H120.235ZM120.235 22.2177C125.696 22.2177 129.263 18.5395 129.263 13.4124C129.263 8.28522 125.696 4.53272 120.235 4.53272H115.108V22.2177H120.235ZM153.607 0.185767H149.372L137.928 26.3789H142.61L145.285 20.1H157.582L160.22 26.3789H165.05L153.607 0.185767ZM155.911 16.0503H146.957L151.415 5.64732L155.911 16.0503ZM220.992 13.3381C220.992 5.9817 215.345 0.371535 207.171 0.371535H197.474V26.3789H207.171C215.345 26.3789 220.992 20.6944 220.992 13.3381ZM216.199 13.4124C216.199 18.5395 212.633 22.2177 207.171 22.2177H202.044V4.53272H207.171C212.633 4.53272 216.199 8.28522 216.199 13.4124Z"></path></svg></span></a>
+    </div>
+    <div class="hl-units">
+      <a class="hl-unit" href="https://texasinnovationcenter.utexas.edu" target="_blank" rel="noopener noreferrer"><span>The University of Texas at Austin</span><span>Texas Innovation Center</span></a>
+      <a class="hl-unit" href="https://computing.utexas.edu/" target="_blank" rel="noopener noreferrer"><span>The University of Texas at Austin</span><span>School of Computing</span></a>
+      <a class="hl-unit" href="https://tech.utexas.edu/" target="_blank" rel="noopener noreferrer"><span>The University of Texas at Austin</span><span>Enterprise Technology</span></a>
+      <a class="hl-unit" href="https://tech.utexas.edu/services-tools/ai" target="_blank" rel="noopener noreferrer"><span>The University of Texas at Austin</span><span>AI Studio</span></a>
+    </div>
+  </div>
+</section>
+{:/nomarkdown}
