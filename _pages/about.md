@@ -19,6 +19,8 @@ In Fall 2026, partnering with OpenAI, I am teaching **[Building Large Language M
 (Unfortunately we are not offering this class in the Spring semester.)
 
 ## News
+* [Kordi](https://kordi.ai) has replaced Slack as my lab's primary communication tool. Welcome to use it or [contribute](https://github.com/Kordi-AI/Kordi).
+* Very excited to open-source [Kordi](https://kordi.ai), an AI-native collaboration space for humans and agents. [[Code]](https://github.com/Kordi-AI/Kordi)
 * Interviewed with [NPR](https://www.npr.org/2026/11/10/nx-s1-6018588/should-you-trust-new-ai-agents-with-your-money-and-data) and shared our latest research on AI Agents! 
 * Released [Realtime-Bench](https://arxiv.org/abs/2610.22155), a benchmark for whether frontier models can solve real-time interactive problems. [[Website]](https://realtimeagents.org/) • [[Code]](https://github.com/RealtimeAgents/Realtime-Bench)
 * Released [AISPA](https://arxiv.org/abs/2607.28617), the first user-centric system prompt standard for large language model applications and [SystemPromptIndex](https://systempromptindex.ai/aispa), the largest open system prompt library in the world. 
@@ -45,7 +47,7 @@ My research focuses on Large Language Models, Human-AI Collaboration and AI Agen
 - [System Prompt Index](https://systempromptindex.ai)
 - [Interactive Evaluation](https://arxiv.org/abs/2605.17829) 
 - [OvertonBench](https://arxiv.org/abs/2512.01351)
-- [AI Delegation](/files/AI_Agents_are_not_ready.pdf)
+- [AI Delegation](https://arxiv.org/abs/2612.11930)
 
 
 ## Awards & Recognition

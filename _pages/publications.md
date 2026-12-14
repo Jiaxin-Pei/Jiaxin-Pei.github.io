@@ -40,9 +40,9 @@ redirect_from:
   *Yijiang River Dong, Zexue He, Cheng Yu, Tiancheng Hu, Michael J Ryan, Jan Batzner, Zheng Hui, Shaolong Wu, Orestis Papakyriakopoulos, Alex Pentland, Nigel Collier, **Jiaxin Pei***  
   [[Paper]](https://arxiv.org/abs/2610.31272)
 
-* **AI Agents Are Not Ready to be Agents: Loyalty, Trust, and Accountability Issues in AI Delegation**  
-  *Inyoung Cheong, Wenyue Hua, Robert Mahari, Tobin South, Zexue He, Alex Pentland, **Jiaxin Pei***  
-  [[Working Paper]](/files/AI_Agents_are_not_ready.pdf)
+* **AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation**  
+  *Inyoung Cheong, Wenyue Hua, Julie Zhang, Robert Mahari, Tobin South, Zexue He, Alex Pentland, **Jiaxin Pei***  
+  [[Paper]](https://arxiv.org/abs/2612.11930)
 
 * **BAGEN: Are LLM Agents Budget-Aware?**  
   *Yuxiang Lin, Zihan Wang, Mengyang Liu, Yuxuan Shan, Longju Bai, Junyao Zhang, Xing Jin, Boshan Chen, Jinyan Su, Xingyao Wang, **Jiaxin Pei**, Manling Li*  
