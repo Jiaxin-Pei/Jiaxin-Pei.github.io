@@ -57,27 +57,6 @@ redirect_from:
   [[Paper]](https://arxiv.org/abs/2506.00073) • [[Code]](https://github.com/ShenzheZhu/A2A-NT)  
   Media: [MIT Technology Review](https://www.technologyreview.com/2025/06/17/1118910/ai-price-negotiation/) • [Stanford HAI](https://hai.stanford.edu/news/the-art-of-the-automated-negotiation) • [Forbes](https://www.forbes.com/sites/rashishrivastava/2025/06/17/the-prompt-white-collar-bloodbaths/)
 
-* **Sex, Drugs, and LLMs: Social Desirability Bias in Language Models**  
-  *Sophia Kazinnik, José Ramón Enríquez, Jacy Anthis, David Nguyen, **Jiaxin Pei***  
-  [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6752998)
-
-* **Interactive Evaluation Requires a Design Science**  
-  *Keyang Xuan, Peiyang Song, Pan Lu, Pengrui Han, Wenkai Li, Zhenyu Zhang, Zexue He, Wenyue Hua, Manling Li, Jiaxuan You, Adrian Weller, Yizhong Wang, **Jiaxin Pei***  
-  [[Paper]](https://arxiv.org/abs/2605.17829)
-
-* **Deliberation.io: Facilitating Democratic and Civil Engagement at Scale with Open-Source and Open-Science**  
-  ***Jiaxin Pei**, José Ramón Enríquez, Umar Patel, Alia Braley, Nuole Chen, Lily Tsai, and Alex Pentland*  
-  [[Website]](https://deliberation.io)  
-  Media: [GovTech](https://www.govtech.com/artificial-intelligence/washington-d-c-will-pilot-ai-at-public-listening-session) • [Stanford Daily](https://stanforddaily.com/2025/09/24/digital-economy-lab-launches-platform/) 
-
-* **Permission Manifests for Web Agents**  
-  *Samuele Marro, Alan Chan, Xinxing Ren, Lewis Hammond, Jesse Wright, Gurjyot Wanga, Tiziano Piccardi, Nuno Campos, Tobin South, Jialin Yu, Alex Pentland, Philip Torr, **Jiaxin Pei***  
-  [[Paper]](https://arxiv.org/abs/2601.02371)
-
-* **Identity Management for Agentic AI: The new frontier of authorization, authentication, and security for an AI agent world**  
-  *Tobin South, Subramanya Nagabhushanaradhya, Ayesha Dissanayaka, Sarah Cecchetti, George Fletcher, Victor Lu, Aldo Pietropaolo, Dean H Saxe, Jeff Lombardo, Abhishek Maligehalli Shivalingaiah, Stan Bounev, Alex Keisner, Andor Kesselman, Zack Proser, Ginny Fahs, Andrew Bunyea, Ben Moskowitz, Atul Tulshibagwale, Dazza Greenwood, **Jiaxin Pei**, Alex Pentland*  
-  [[Paper]](https://arxiv.org/abs/2510.25819)
-
 <!-- * **Writing Patterns Reveal a Hidden Division of Labor in Scientific Teams**  
   *Lulin Yang, **Jiaxin Pei**, Lingfei Wu*  
   [[Paper]](https://arxiv.org/abs/2504.14093)
@@ -87,6 +66,11 @@ redirect_from:
   [[Paper]](https://arxiv.org/abs/2412.06864) [[Website]](https://political-llm.org) -->
 
 ## 2027
+
+* **Interactive Task Alignment as a POMDP**  
+  *Andy Dai\*, Zexue He\*, Zhenyu Zhang, Alex Pentland, **Jiaxin Pei***  
+  ICLR 2027  
+  [[Paper]](https://arxiv.org/abs/2607.16412) • [[Code]](https://github.com/dai-andy/task-alignment) • [[Data]](https://huggingface.co/datasets/daiandy/task-alignment-dataset)
 
 * **WORKBank: Auditing AI Agent Readiness Against Worker Desire across the U.S. Workforce**  
   *Yijia Shao, Humishka Zope, Yucheng Jiang, **Jiaxin Pei**, David Nguyen, Erik Brynjolfsson, Diyi Yang*  
