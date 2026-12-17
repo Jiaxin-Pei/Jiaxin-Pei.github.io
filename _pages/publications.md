@@ -48,12 +48,6 @@ redirect_from:
   *Yuxiang Lin, Zihan Wang, Mengyang Liu, Yuxuan Shan, Longju Bai, Junyao Zhang, Xing Jin, Boshan Chen, Jinyan Su, Xingyao Wang, **Jiaxin Pei**, Manling Li*  
   [[Paper]](https://ragen-ai.github.io/bagen/bagen.pdf) • [[Project Page]](https://ragen-ai.github.io/bagen)
 
-
-* **How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks**  
-  *Longju Bai, Zhemin Huang, Xingyao Wang, Jiao Sun, Rada Mihalcea, Erik Brynjolfsson, Alex Pentland, **Jiaxin Pei***  
-  [[Paper]](https://arxiv.org/abs/2604.22750) • [[Project Page]](https://longjubai.github.io/agent_token_consumption/)  
-  Media: [Fast Company](https://www.fastcompany.com/91572876/the-ai-economy-runs-on-this-incredibly-vague-unit) | [Mckinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/is-that-ai-agent-worth-it-agentic-economics-and-the-modern-operating-model#/) | [Financial Times](https://ig.ft.com/ai-tokens/?accessToken=zwAAAaD2RgF7kc8jmwPtJzdNudOxLaAd9rZ2wQ.MEYCIQC-ZdVD-VVohnvB-TG5LBZHkrDDkOgK68dXBdNNhMT5YAIhAJYK7OMibZyEV_cPmte5KO0rf6yk9xNdv9-DVm7vvkOC&sharetype=gift&syn-25a6b1a6=1&token=32e5bd39-bd06-404f-981e-2adc8458c6f5) | [Forbes](https://www.forbes.com/councils/forbesfinancecouncil/2026/09/28/the-real-cost-of-ai-for-banks-and-insurers-is-not-the-price-of-a-token/) 
-
 * **Multi-User Large Language Model Agents**  
   *Shu Yang, Shenzhe Zhu, Hao Zhu, José Ramón Enríquez, Di Wang, Alex Pentland, Michiel A. Bakker, **Jiaxin Pei***  
   [[Paper]](https://arxiv.org/abs/2604.08567) • [[Code]](https://github.com/Korde-AI/Multi-User-LLM-Agent)
@@ -70,11 +64,6 @@ redirect_from:
 * **Interactive Evaluation Requires a Design Science**  
   *Keyang Xuan, Peiyang Song, Pan Lu, Pengrui Han, Wenkai Li, Zhenyu Zhang, Zexue He, Wenyue Hua, Manling Li, Jiaxuan You, Adrian Weller, Yizhong Wang, **Jiaxin Pei***  
   [[Paper]](https://arxiv.org/abs/2605.17829)
-
-* **Future of Work with AI Agents: Auditing Automation and Augmentation Potential across the U.S. Workforce**  
-  *Yijia Shao, Humishka Zope, Yucheng Jiang, **Jiaxin Pei**, David Nguyen, Erik Brynjolfsson, Diyi Yang*  
-  [[Paper]](https://arxiv.org/abs/2506.06576) • [[Website]](https://futureofwork.saltlab.stanford.edu) • [[Data]](https://github.com/SALT-NLP/workbank)  
-  Media: [Forbes](https://www.forbes.com/sites/avivalegatt/2025/06/16/ai-agents-are-set-to-transform-higher-education-heres-how/) • [Stanford HAI](https://hai.stanford.edu/news/what-workers-really-want-from-artificial-intelligence)
 
 * **Deliberation.io: Facilitating Democratic and Civil Engagement at Scale with Open-Source and Open-Science**  
   ***Jiaxin Pei**, José Ramón Enríquez, Umar Patel, Alia Braley, Nuole Chen, Lily Tsai, and Alex Pentland*  
@@ -96,6 +85,20 @@ redirect_from:
 * **Political-LLM: Large Language Models in Political Science**  
   *Lincan Li, Jiaqi Li, Catherine Chen, Fred Gui, Hongjia Yang, Chenxiao Yu, Zhengguang Wang, Jianing Cai, Junlong Aaron Zhou, Bolin Shen, Alex Qian, Weixin Chen, Zhongkai Xue, Lichao Sun, Lifang He, Hanjie Chen, Kaize Ding, Zijian Du, Fangzhou Mu, **Jiaxin Pei**, Jieyu Zhao, Swabha Swayamdipta, Willie Neiswanger, Hua Wei, Xiyang Hu, Shixiang Zhu, Tianlong Chen, Yingzhou Lu, Yang Shi, Lianhui Qin, Tianfan Fu, Zhengzhong Tu, Yuzhe Yang, Jaemin Yoo, Jiaheng Zhang, Ryan Rossi, Liang Zhan, Liang Zhao, Emilio Ferrara, Yan Liu, Furong Huang, Xiangliang Zhang, Lawrence Rothenberg, Shuiwang Ji, Philip S. Yu, Yue Zhao, Yushun Dong*  
   [[Paper]](https://arxiv.org/abs/2412.06864) [[Website]](https://political-llm.org) -->
+
+## 2027
+
+* **WORKBank: Auditing AI Agent Readiness Against Worker Desire across the U.S. Workforce**  
+  *Yijia Shao, Humishka Zope, Yucheng Jiang, **Jiaxin Pei**, David Nguyen, Erik Brynjolfsson, Diyi Yang*  
+  ICLR 2027  
+  [[Paper]](https://arxiv.org/abs/2506.06576) • [[Website]](https://futureofwork.saltlab.stanford.edu) • [[Data]](https://github.com/SALT-NLP/workbank)  
+  Media: [Forbes](https://www.forbes.com/sites/avivalegatt/2025/06/16/ai-agents-are-set-to-transform-higher-education-heres-how/) • [Stanford HAI](https://hai.stanford.edu/news/what-workers-really-want-from-artificial-intelligence)
+
+* **How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks**  
+  *Longju Bai, Zhemin Huang, Xingyao Wang, Jiao Sun, Rada Mihalcea, Erik Brynjolfsson, Alex Pentland, **Jiaxin Pei***  
+  ICLR 2027  
+  [[Paper]](https://arxiv.org/abs/2604.22750) • [[Project Page]](https://longjubai.github.io/agent_token_consumption/)  
+  Media: [Fast Company](https://www.fastcompany.com/91572876/the-ai-economy-runs-on-this-incredibly-vague-unit) | [Mckinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/is-that-ai-agent-worth-it-agentic-economics-and-the-modern-operating-model#/) | [Financial Times](https://ig.ft.com/ai-tokens/?accessToken=zwAAAaD2RgF7kc8jmwPtJzdNudOxLaAd9rZ2wQ.MEYCIQC-ZdVD-VVohnvB-TG5LBZHkrDDkOgK68dXBdNNhMT5YAIhAJYK7OMibZyEV_cPmte5KO0rf6yk9xNdv9-DVm7vvkOC&sharetype=gift&syn-25a6b1a6=1&token=32e5bd39-bd06-404f-981e-2adc8458c6f5) | [Forbes](https://www.forbes.com/councils/forbesfinancecouncil/2026/09/28/the-real-cost-of-ai-for-banks-and-insurers-is-not-the-price-of-a-token/)
 
 ## 2026
 
