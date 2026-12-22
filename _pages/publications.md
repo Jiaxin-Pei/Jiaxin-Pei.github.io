@@ -40,10 +40,6 @@ redirect_from:
   *Yijiang River Dong, Zexue He, Cheng Yu, Tiancheng Hu, Michael J Ryan, Jan Batzner, Zheng Hui, Shaolong Wu, Orestis Papakyriakopoulos, Alex Pentland, Nigel Collier, **Jiaxin Pei***  
   [[Paper]](https://arxiv.org/abs/2610.31272)
 
-* **AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation**  
-  *Inyoung Cheong, Wenyue Hua, Julie Zhang, Robert Mahari, Tobin South, Zexue He, Alex Pentland, **Jiaxin Pei***  
-  [[Paper]](https://arxiv.org/abs/2612.11930)
-
 * **BAGEN: Are LLM Agents Budget-Aware?**  
   *Yuxiang Lin, Zihan Wang, Mengyang Liu, Yuxuan Shan, Longju Bai, Junyao Zhang, Xing Jin, Boshan Chen, Jinyan Su, Xingyao Wang, **Jiaxin Pei**, Manling Li*  
   [[Paper]](https://ragen-ai.github.io/bagen/bagen.pdf) • [[Project Page]](https://ragen-ai.github.io/bagen)
@@ -83,6 +79,11 @@ redirect_from:
   ICLR 2027  
   [[Paper]](https://arxiv.org/abs/2604.22750) • [[Project Page]](https://longjubai.github.io/agent_token_consumption/)  
   Media: [Fast Company](https://www.fastcompany.com/91572876/the-ai-economy-runs-on-this-incredibly-vague-unit) | [Mckinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/is-that-ai-agent-worth-it-agentic-economics-and-the-modern-operating-model#/) | [Financial Times](https://ig.ft.com/ai-tokens/?accessToken=zwAAAaD2RgF7kc8jmwPtJzdNudOxLaAd9rZ2wQ.MEYCIQC-ZdVD-VVohnvB-TG5LBZHkrDDkOgK68dXBdNNhMT5YAIhAJYK7OMibZyEV_cPmte5KO0rf6yk9xNdv9-DVm7vvkOC&sharetype=gift&syn-25a6b1a6=1&token=32e5bd39-bd06-404f-981e-2adc8458c6f5) | [Forbes](https://www.forbes.com/councils/forbesfinancecouncil/2026/09/28/the-real-cost-of-ai-for-banks-and-insurers-is-not-the-price-of-a-token/)
+
+* **AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation**  
+  *Inyoung Cheong, Wenyue Hua, Julie Zhang, Robert Mahari, Tobin South, Zexue He, Alex Pentland, **Jiaxin Pei***  
+  FAccT 2027  
+  [[Paper]](https://arxiv.org/abs/2612.11930)
 
 ## 2026
 
