@@ -15,10 +15,11 @@ I am currently an Assistant Professor in Information Science at [UT-Austin's Sch
 
 My research focuses on AI Agents, Human-AI Collaboration and Agentic Economy. My research has been covered by global media like The New York Times, MIT Technology Review, Forbes, and The Wall Street Journal. If you are interested in working with me, please check out [this page](https://jiaxin-pei.github.io/working-with-me/).
 
-In Fall 2026, partnering with OpenAI, I am teaching **[Building Large Language Model Applications](/courses/ai-startup/F26/)**, a first-of-its-kind course designed to **help students build "YC-ready" AI applications in 15 weeks** within a curated, hands-on classroom environment. If you are an investor, founder, or industry partner interested in collaborating or sponsoring, I would love to connect — please [reach out](mailto:jiaxinpei@utexas.edu)!
-(Unfortunately we are not offering this class in the Spring semester.)
+I invest in and mentor startups. I teach the AI Startup Class at UT-Austin. In Fall 2026, we partnered with OpenAI to create a first-of-its-kind [AI Startup course](https://jiaxin-pei.github.io/courses/ai-startup/F26/) designed to **help students build "YC-ready" AI applications in 15 weeks** within a curated, hands-on classroom environment. As of December 2026, the class has produced 20 startup projects and attracted $1.5 million in investment from top accelerators such as [Y Combinator](https://www.ycombinator.com), [Afore](https://www.afore.vc/), and [Character Lab](https://www.character.vc/labs). Check out the startup list [here](https://jiaxin-pei.github.io/courses/ai-startup/F26/#the-startups). (Unfortunately, we are not offering this class in Spring 2027)
 
 ## News
+
+* Released [Humanly](https://writehumanly.net), a configurable and traceable platform for human-AI collaborative writing. [[Paper]](https://arxiv.org/abs/2607.21758)
 * [Kordi](https://kordi.ai) has replaced Slack as my lab's primary communication tool. Welcome to use it or [contribute](https://github.com/Kordi-AI/Kordi).
 * Very excited to open-source [Kordi](https://kordi.ai), an AI-native collaboration space for humans and agents. [[Code]](https://github.com/Kordi-AI/Kordi)
 * Interviewed with [NPR](https://www.npr.org/2026/11/10/nx-s1-6018588/should-you-trust-new-ai-agents-with-your-money-and-data) and shared our latest research on AI Agents! 
@@ -28,15 +29,18 @@ In Fall 2026, partnering with OpenAI, I am teaching **[Building Large Language M
 * Interview with The New York Times Magazine: [Chatbots Are Pushing Us Toward a Post-Human Internet](https://www.nytimes.com/2026/08/14/magazine/ai-chatbots-internet-communication-loops.html).
 
 ## Research Interests
+
 My research focuses on Large Language Models, Human-AI Collaboration and AI Agents. Currently, I am working on the following directions:
 
 **1. Economics of AI Agents / Agentic Economy**
+
 - [Budget-aware AI Agents](https://ragen-ai.github.io/bagen/bagen.pdf)
 - [Agent Token Consumption](https://arxiv.org/abs/2604.22750)
 - [Agent Token Waste](https://arxiv.org/abs/2611.07238)
 - [Agent-to-Agent Negotiation](https://arxiv.org/abs/2506.00073)
 
 **2. Collaborative Agents and AI-native Organizations**
+
 - [Realtime-Bench](https://arxiv.org/abs/2610.22155)
 - [Multi-User LLM Agent](https://arxiv.org/abs/2604.08567)
 - [CooperBench](https://arxiv.org/pdf/2601.13295)
@@ -44,11 +48,11 @@ My research focuses on Large Language Models, Human-AI Collaboration and AI Agen
 - [Deliberation.io](https://deliberation.io)
 
 **3. Evaluation and Governance of Frontier AI Systems**
+
 - [System Prompt Index](https://systempromptindex.ai)
 - [Interactive Evaluation](https://arxiv.org/abs/2605.17829) 
 - [OvertonBench](https://arxiv.org/abs/2512.01351)
 - [AI Delegation](https://arxiv.org/abs/2612.11930)
-
 
 ## Awards & Recognition
 
@@ -60,15 +64,18 @@ My research focuses on Large Language Models, Human-AI Collaboration and AI Agen
 ## Group
 
 ### PhD Students
+
 [Shenzhe Zhu](https://shenzhezhu.github.io)  
 [Jingyu Tang](https://jytang0621.github.io)  
 [Keyang Xuan](https://keyangds.github.io) (co-advised with Yizhong Wang)  
 
 ### Other active collaborators
+
 [Longju Bai](https://longjubai.github.io) (PhD at UMich)  
 [Shu Yang](https://shuyhere.notion.site/Shu-Yang-1210f14e46e080f18511e448279487e6) (PhD at KAUST)
 
 ### Masters and Undergraduate
+
 Andy Dai (Undergrad at Stanford)  
 David Anugraha (Master's student at Stanford)  
 Haoqian Zhang (Undergrad at UToronto)  
@@ -78,10 +85,8 @@ Haoqian Zhang (Undergrad at UToronto)
 Xu Yang (Master's student at UT-Austin)  
 Zehan Li (Master's student at UChicago)
 
-
-
-
 ### Past Mentees and Alumni
+
 Fangqing Lin (Master's student at UMich)  
 Mingqian Zheng (Master's student at UMich, now PhD at CMU)  
 Huaman Sun (Master's student at UMich, now PhD at Northwestern)  
@@ -90,11 +95,3 @@ Michelle Liu (Master's student at Stanford, now SDE at Adobe)
 Zhenyu Zhang (Master's student at Stanford, MTS at OpenAI)  
 Tim Chen (Master's student at Stanford, now SDE at Stripe)  
 Anshika Agarwal (Master's student at Stanford, now at Meta MSL)  
-
-
-<!-- * 2 papers accepted to NAACL and 2 papers accepted to CHI! A great start to 2025! -->
-<!-- * [POTATO](https://github.com/davidjurgens/potato) won the Best Demo Paper Award at HCOMP 2024! -->
-<!-- * [POTATO](https://github.com/davidjurgens/potato), our open-source annotation system reached 40K downloads! Try it out if you need data labeling! -->
-<!-- * Our [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4603146) on how Canvas transforms sequential grading bias into initial disparities won the Best Student Paper Award at [the ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO 2023)](https://conference2023.eaamo.org/awards/) -->
-<!-- * Two papers accepted to EMNLP 2023! -->
-<!-- * Our paper on [modeling information change in science communication](https://arxiv.org/abs/2210.13001) won an Honorable Mention Award at [the International Conference on Computational Social Science (IC2S2 2023)](https://ic2s2-2023.org/awards) -->

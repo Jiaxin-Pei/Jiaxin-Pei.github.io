@@ -28,6 +28,10 @@ redirect_from:
 
 ## Recent Preprints
 
+* **Humanly: A Configurable and Traceable Environment for Human-AI Collaborative Writing**  
+  *Shenzhe Zhu, Haoqian Zhang, Xu Yang, Jingyu Tang, Yi Nian, Xiaoxue Du, Shu Yang, Alex Pentland, Joachim Baumann, **Jiaxin Pei***  
+  [[Paper]](https://arxiv.org/pdf/2607.21758) • [[Website]](https://writehumanly.net) • [[Code]](https://github.com/WriteHumanly/Humanly)
+
 * **AISPA: User-Centric System Prompt Auditing for Large Language Model Applications**  
   *Xiangning Lin, Shenzhe Zhu, Shu Yang, Zhenyu Zhang, Haoqian Zhang, Yipeng Zhao, Chengxuan Qian, Tianwei Wang, Ziheng Zhang, Zhenlong Yuan, Dingcheng Wang, Juncheng Wu, Yuan Si, Jiaxin Liu, Baolong Bi, Robert Mahari, Tobin South, Dazza Greenwood, Zexue He, Rishi Bommasani, Sophia Kazinnik, Andreas Haupt, Samuele Marro, Erik Brynjolfsson, Alex Pentland, **Jiaxin Pei***  
   [[Paper]](https://arxiv.org/abs/2607.28617) • [[Website]](https://systempromptindex.ai/aispa) • [[Code]](https://github.com/SystemPromptIndex/SystemPromptIndex)
